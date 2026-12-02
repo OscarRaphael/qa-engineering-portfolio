@@ -4,14 +4,14 @@ permissions:
   contents: read
 jobs:
   api:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm ci
-      - run: docker run -d --name serverest -p 3000:3000 serverest/serverest:latest
+      - run: docker run -d --name serverest -p 3000:3000 paulogoncalvesbh/serverest:latest
       - run: |
           for i in $(seq 1 30); do
             if curl -fsS http://localhost:3000/produtos; then exit 0; fi
@@ -21,13 +21,16 @@ jobs:
       - run: npm test -- --reporter junit --reporter-options 'mochaFile=reports/api-[hash].xml'
         env:
           CYPRESS_BASE_URL: http://localhost:3000
+      - name: ServeRest logs
+        if: always()
+        run: docker logs serverest || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: api-results
           path: reports/
   web:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: playwright
