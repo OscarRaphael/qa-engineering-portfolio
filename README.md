@@ -1,5 +1,7 @@
 # QA Engineering Portfolio
 
+[![Quality checks](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml) ![Cypress](https://img.shields.io/badge/API-Cypress-17202C) ![Playwright](https://img.shields.io/badge/Web-Playwright-2EAD33) ![k6](https://img.shields.io/badge/Performance-k6-7D64FF)
+
 **English** | [Português (BR)](README.pt-BR.md)
 
 QA Engineer with 7 years of experience in Web, Mobile, API and microservices testing. Bachelor's degree in Information Systems and postgraduate specialization in Agile Testing.
@@ -22,7 +24,7 @@ For performance: install k6 and run `k6 run performance/serverest.js` against yo
 - [Risk-based strategy, traceability and exploratory testing](docs/test-strategy.md)
 - [AI-assisted testing guidelines](AGENTS.md)
 
-CI configuration and test results must be reviewed before claiming a passing baseline. Performance thresholds are illustrative, not production SLAs.
+See [GitHub Actions runs and reports](https://github.com/OscarRaphael/qa-engineering-portfolio/actions) for actual API, Web, performance smoke and audit results. Contract checks cover product-list fields and types; the Web stub uses a synthetic endpoint to demonstrate network interception. Performance thresholds are illustrative, not production SLAs.
 
 ## Contact
 [GitHub](https://github.com/OscarRaphael)
