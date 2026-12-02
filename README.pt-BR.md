@@ -23,7 +23,7 @@ Utilize Node.js 22 e Docker.
 Instale as dependências com `npm ci`. Inicie uma instância isolada do ServeRest:
 
 ```bash
-docker run --rm -p 3000:3000 serverest/serverest:latest
+docker run --rm -p 3000:3000 paulogoncalvesbh/serverest:latest
 ```
 
 Configure a variável de ambiente `CYPRESS_BASE_URL` com o valor `http://localhost:3000` e execute `npm test`.
