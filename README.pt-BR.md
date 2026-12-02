@@ -1,5 +1,7 @@
 # Portfólio de Engenharia de Qualidade (QA)
 
+[![Quality checks](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml) ![Cypress](https://img.shields.io/badge/API-Cypress-17202C) ![Playwright](https://img.shields.io/badge/Web-Playwright-2EAD33) ![k6](https://img.shields.io/badge/Performance-k6-7D64FF)
+
 **Português (BR)** | [English](README.md)
 
 ## Sobre mim
@@ -54,8 +56,10 @@ Utilize exclusivamente uma instância local isolada. Configure a variável `SCEN
 - [Casos de teste](docs/test-cases.md)
 - [Diretrizes para testes assistidos por IA](AGENTS.md)
 
-A configuração de CI e os resultados dos testes ainda precisam ser validados antes de declarar uma execução bem-sucedida. Os limites de performance são ilustrativos e não representam SLAs de produção.
+Consulte as [execuções e relatórios do GitHub Actions](https://github.com/OscarRaphael/qa-engineering-portfolio/actions) para verificar os resultados reais de API, Web, smoke de performance e auditoria. A validação de contrato cobre campos e tipos da listagem de produtos; o stub Web utiliza um endpoint sintético para demonstrar interceptação de rede. Os limites de performance são ilustrativos e não representam SLAs de produção.
 
 ## Contato
 
 [GitHub](https://github.com/OscarRaphael)
+
+[LinkedIn](https://www.linkedin.com/in/oscar-raphael/)
