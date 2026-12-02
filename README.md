@@ -24,3 +24,4 @@ CI configuration and test results must be reviewed before claiming a passing bas
 
 ## Contact
 [GitHub](https://github.com/OscarRaphael)
+[Linkedin](https://www.linkedin.com/in/oscar-raphael/)
