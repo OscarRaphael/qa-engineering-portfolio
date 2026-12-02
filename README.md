@@ -1,5 +1,7 @@
 # QA Engineering Portfolio
 
+**English** | [Português (BR)](README.pt-BR.md)
+
 QA Engineer with 7 years of experience in Web, Mobile, API and microservices testing. Bachelor's degree in Information Systems and postgraduate specialization in Agile Testing.
 
 ## Projects
