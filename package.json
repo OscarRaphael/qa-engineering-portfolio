@@ -1,9 +1,11 @@
 {
-  "name": "playwright_studies",
+  "name": "qa-engineering-portfolio",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "cypress run"
+    "test": "cypress run",
+    "test:api": "cypress run",
+    "test:open": "cypress open"
   },
   "license": "ISC",
   "type": "commonjs",

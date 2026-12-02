@@ -1,2 +1,26 @@
-# qa-engineering-portfolio
-QA Engineering Portfolio - Web and API Automation with Playwright
+# QA Engineering Portfolio
+
+QA Engineer with 7 years of experience in Web, Mobile, API and microservices testing. Bachelor's degree in Information Systems and postgraduate specialization in Agile Testing.
+
+## Projects
+| Layer | Tool | Target |
+|---|---|---|
+| API | Cypress | ServeRest |
+| Web | Playwright / TypeScript | SauceDemo |
+| Performance | k6 | Local ServeRest |
+
+## Run locally
+Use Node.js 22 and Docker. Install API dependencies with `npm ci`. Start an isolated ServeRest instance with `docker run --rm -p 3000:3000 serverest/serverest:latest`.
+Run `npm test` (set `CYPRESS_BASE_URL=http://localhost:3000` to use the local instance).
+For Web: `cd playwright && npm install && npx playwright install && npx playwright test`.
+For performance: install k6 and run `k6 run performance/serverest.js` against your own local instance. Set SCENARIO=load or SCENARIO=stress for larger runs.
+
+## Quality engineering
+- [API contract reference](docs/serverest.md)
+- [Risk-based strategy, traceability and exploratory testing](docs/test-strategy.md)
+- [AI-assisted testing guidelines](AGENTS.md)
+
+CI configuration and test results must be reviewed before claiming a passing baseline. Performance thresholds are illustrative, not production SLAs.
+
+## Contact
+[GitHub](https://github.com/OscarRaphael)

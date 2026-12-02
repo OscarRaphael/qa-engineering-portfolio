@@ -13,3 +13,7 @@ cypress/downloads/
 .env.*
 !.env.example
 cypress.env.json
+
+reports/
+playwright/playwright-report/
+playwright/test-results/
