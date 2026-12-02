@@ -78,6 +78,7 @@ jobs:
         run: |
           mkdir -p reports
           set +e
+          npm view cross-spawn@latest version dist.integrity dependencies engines --json
           npm audit --json > reports/npm-audit.json
           result=$?
           cat reports/npm-audit.json
