@@ -12,7 +12,7 @@ QA Engineer with 7 years of experience in Web, Mobile, API and microservices tes
 | Performance | k6 | Local ServeRest |
 
 ## Run locally
-Use Node.js 22 and Docker. Install API dependencies with `npm ci`. Start an isolated ServeRest instance with `docker run --rm -p 3000:3000 serverest/serverest:latest`.
+Use Node.js 22 and Docker. Install API dependencies with `npm ci`. Start an isolated ServeRest instance with `docker run --rm -p 3000:3000 paulogoncalvesbh/serverest:latest`.
 Run `npm test` (set `CYPRESS_BASE_URL=http://localhost:3000` to use the local instance).
 For Web: `cd playwright && npm install && npx playwright install && npx playwright test`.
 For performance: install k6 and run `k6 run performance/serverest.js` against your own local instance. Set SCENARIO=load or SCENARIO=stress for larger runs.
