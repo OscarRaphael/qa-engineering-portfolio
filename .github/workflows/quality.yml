@@ -39,7 +39,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install
+      - name: Install Web dependencies with bounded retries
+        run: |
+          for attempt in 1 2 3; do
+            if npm install --no-audit --no-fund --fetch-retries=3 --fetch-retry-mintimeout=10000 --fetch-retry-maxtimeout=60000; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "Dependency installation failed after 3 attempts." >&2
+              exit 1
+            fi
+            echo "Transient npm install failure (attempt $attempt). Retrying..."
+            sleep $((attempt * 10))
+          done
       - run: npx playwright install --with-deps chromium firefox
       - run: npm test
       - uses: actions/upload-artifact@v4
