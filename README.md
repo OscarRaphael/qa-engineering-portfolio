@@ -6,6 +6,24 @@
 
 QA Engineer with 7 years of experience in Web, Mobile, API and microservices testing. Bachelor's degree in Information Systems and postgraduate specialization in Agile Testing.
 
+## Explore this portfolio
+
+This is an **executable QA engineering portfolio**, not merely a list of tools. Explore the working examples first, then browse the categorized toolbox inspired by [Awesome QA](https://github.com/awelist/awesome-qa).
+
+### Contents
+- [Projects](#projects)
+- [QA toolbox and learning resources](#qa-toolbox-and-learning-resources)
+- [Quality engineering](#quality-engineering)
+- [Run locally](#run-locally)
+- [Evolution roadmap](#evolution-roadmap)
+- [Contact](#contact)
+
+### QA toolbox and learning resources
+Browse the [categorized QA toolbox](docs/qa-toolbox.md) for API, Web, performance, mobile, CI/CD, security, accessibility, testing strategy and AI-assisted QA. Each item is explicitly labeled as **implemented here**, **professional experience / study**, or **planned**, with evidence links where available.
+
+### Evolution roadmap
+See the [prioritized roadmap](docs/roadmap.md) for planned coverage improvements and future experiments. Planned items are not represented as completed work.
+
 ## Projects
 | Layer | Tool | Target |
 |---|---|---|
