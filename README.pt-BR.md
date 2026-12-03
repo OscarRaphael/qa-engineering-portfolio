@@ -8,6 +8,24 @@
 
 Sou QA Engineer com 7 anos de experiência em testes de aplicações Web, Mobile, APIs e microsserviços. Sou formado em Sistemas de Informação e pós-graduado em Testes Ágeis.
 
+## Explore o portfólio
+
+Este é um **portfólio de engenharia de qualidade com testes executáveis**, não apenas uma relação de ferramentas. Comece pelos projetos e depois consulte o catálogo organizado por áreas, inspirado no [Awesome QA](https://github.com/awelist/awesome-qa).
+
+### Índice
+- [Projetos](#projetos)
+- [Ferramentas e referências de QA](#ferramentas-e-referências-de-qa)
+- [Engenharia de qualidade](#engenharia-de-qualidade)
+- [Como executar localmente](#como-executar-localmente)
+- [Roadmap de evolução](#roadmap-de-evolução)
+- [Contato](#contato)
+
+### Ferramentas e referências de QA
+Consulte o [catálogo de ferramentas por categorias](docs/qa-toolbox.pt-BR.md), incluindo API, Web, performance, mobile, CI/CD, segurança, acessibilidade, estratégia de testes e IA. Cada tecnologia possui uma classificação clara: **implementada no portfólio**, **experiência profissional / estudo** ou **a explorar**, com links para evidências quando disponíveis.
+
+### Roadmap de evolução
+Confira o [roadmap priorizado](docs/roadmap.pt-BR.md), com melhorias de cobertura e experimentos futuros. Itens planejados não são apresentados como concluídos.
+
 ## Projetos
 
 | Camada | Ferramenta | Aplicação |
