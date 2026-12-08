@@ -17,3 +17,7 @@ cypress.env.json
 reports/
 playwright/playwright-report/
 playwright/test-results/
+
+# Evidências dos testes Selenium WebDriver.
+selenium/reports/
+selenium/node_modules/
