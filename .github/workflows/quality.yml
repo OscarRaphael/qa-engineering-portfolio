@@ -59,6 +59,38 @@ jobs:
         with:
           name: web-results
           path: playwright/playwright-report/
+  selenium:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: selenium
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install Selenium dependencies with bounded retries
+        run: |
+          for attempt in 1 2 3; do
+            if npm install --no-audit --no-fund --fetch-retries=3 --fetch-retry-mintimeout=10000 --fetch-retry-maxtimeout=60000; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "Selenium dependency installation failed after 3 attempts." >&2
+              exit 1
+            fi
+            sleep $((attempt * 10))
+          done
+      - name: Run Selenium WebDriver smoke tests
+        run: npm test
+        env:
+          SELENIUM_HEADLESS: 'true'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: selenium-results
+          path: selenium/reports/
+          if-no-files-found: ignore
   performance:
     runs-on: ubuntu-24.04
     steps:
