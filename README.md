@@ -1,6 +1,6 @@
 # QA Engineering Portfolio
 
-[![Quality checks](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml) ![Cypress](https://img.shields.io/badge/API-Cypress-17202C) ![Playwright](https://img.shields.io/badge/Web-Playwright-2EAD33) ![k6](https://img.shields.io/badge/Performance-k6-7D64FF)
+[![Quality checks](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml) ![Cypress](https://img.shields.io/badge/API-Cypress-17202C) ![Playwright](https://img.shields.io/badge/Web-Playwright-2EAD33) ![Selenium](https://img.shields.io/badge/Web-Selenium-43B02A) ![k6](https://img.shields.io/badge/Performance-k6-7D64FF)
 
 **English** | [Português (BR)](README.pt-BR.md)
 
@@ -29,12 +29,14 @@ See the [prioritized roadmap](docs/roadmap.md) for planned coverage improvements
 |---|---|---|
 | API | Cypress | ServeRest |
 | Web | Playwright / TypeScript | SauceDemo |
+| Web | Selenium WebDriver / JavaScript | SauceDemo |
 | Performance | k6 | Local ServeRest |
 
 ## Run locally
-Use Node.js 22 and Docker. Install API dependencies with `npm ci`. Start an isolated ServeRest instance with `docker run --rm -p 3000:3000 paulogoncalvesbh/serverest:latest`.
+Use Node.js 22 for the API and Playwright suites, Node.js 24+ for Selenium, and Docker for the isolated API service. Install API dependencies with `npm ci`. Start an isolated ServeRest instance with `docker run --rm -p 3000:3000 paulogoncalvesbh/serverest:latest`.
 Run `npm test` (set `CYPRESS_BASE_URL=http://localhost:3000` to use the local instance).
-For Web: `cd playwright && npm install && npx playwright install && npx playwright test`.
+For Playwright Web tests: `cd playwright && npm install && npx playwright install && npx playwright test`.
+For Selenium WebDriver Web tests: `cd selenium && npm install && npm test` (Node.js 24+, Chrome; see the [Selenium guide](selenium/README.md)).
 For performance: install k6 and run `k6 run performance/serverest.js` against your own local instance. Set SCENARIO=load or SCENARIO=stress for larger runs.
 
 ## Quality engineering

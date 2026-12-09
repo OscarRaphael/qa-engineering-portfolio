@@ -31,6 +31,7 @@ Inspirada no **índice por categorias** do [Awesome QA](https://github.com/aweli
 | Ferramenta / prática | Situação | Evidência ou referência |
 |---|---|---|
 | [Playwright](https://playwright.dev/) e TypeScript | **Implementado** | [Testes Web](../playwright/tests/) |
+| [Selenium WebDriver](https://www.selenium.dev/) e JavaScript | **Implementado** | [Cenários de regressão de login](../selenium/tests/login.test.js) e [guia de execução](../selenium/README.pt-BR.md) |
 | Page Object Model | **Implementado no login** | [Page Object](../playwright/pages/login.page.ts) |
 | Cross-browser | **Implementado** | [Chromium e Firefox](../playwright/playwright.config.ts) |
 | Stub e interceptação de rede | **Exemplo isolado** | [Endpoint sintético](../playwright/tests/network.spec.ts) |

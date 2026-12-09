@@ -1,6 +1,6 @@
 # Portfólio de Engenharia de Qualidade (QA)
 
-[![Quality checks](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml) ![Cypress](https://img.shields.io/badge/API-Cypress-17202C) ![Playwright](https://img.shields.io/badge/Web-Playwright-2EAD33) ![k6](https://img.shields.io/badge/Performance-k6-7D64FF)
+[![Quality checks](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/OscarRaphael/qa-engineering-portfolio/actions/workflows/quality.yml) ![Cypress](https://img.shields.io/badge/API-Cypress-17202C) ![Playwright](https://img.shields.io/badge/Web-Playwright-2EAD33) ![Selenium](https://img.shields.io/badge/Web-Selenium-43B02A) ![k6](https://img.shields.io/badge/Performance-k6-7D64FF)
 
 **Português (BR)** | [English](README.md)
 
@@ -32,11 +32,12 @@ Confira o [roadmap priorizado](docs/roadmap.pt-BR.md), com melhorias de cobertur
 |---|---|---|
 | API | Cypress | ServeRest |
 | Web | Playwright / TypeScript | SauceDemo |
+| Web | Selenium WebDriver / JavaScript | SauceDemo |
 | Performance | k6 | ServeRest local |
 
 ## Como executar localmente
 
-Utilize Node.js 22 e Docker.
+Utilize Node.js 22 para API e Playwright, Node.js 24+ para Selenium e Docker.
 
 ### Testes de API
 
@@ -55,6 +56,16 @@ cd playwright
 npm install
 npx playwright install
 npx playwright test
+```
+
+### Testes Web com Selenium WebDriver
+
+Requer Node.js 24+ e Chrome. Veja o [guia da suíte Selenium](selenium/README.pt-BR.md).
+
+```bash
+cd selenium
+npm install
+npm test
 ```
 
 ### Testes de performance

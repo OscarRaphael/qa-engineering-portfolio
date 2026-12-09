@@ -31,6 +31,7 @@ Inspired by the [Awesome QA](https://github.com/awelist/awesome-qa) **categorise
 | Tool / practice | Status | Demonstration or resource |
 |---|---|---|
 | [Playwright](https://playwright.dev/) + TypeScript | **Implemented** | [Web suites](../playwright/tests/) |
+| [Selenium WebDriver](https://www.selenium.dev/) + JavaScript | **Implemented** | [Login regression scenarios](../selenium/tests/login.test.js) and [execution guide](../selenium/README.md) |
 | Page Object Model | **Implemented for login** | [Login page object](../playwright/pages/login.page.ts) |
 | Cross-browser testing | **Implemented** | [Chromium and Firefox config](../playwright/playwright.config.ts) |
 | Network stubbing | **Implemented as isolated demo** | [Synthetic endpoint example](../playwright/tests/network.spec.ts) |
